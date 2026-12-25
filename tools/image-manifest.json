@@ -775,5 +775,38 @@
       "1600": "images/opt/Yachts/yachts-moana-80-cat-jpg-1600.webp"
     },
     "original_bytes": 152519
+  },
+  "Patrol/12-5m-side.jpg": {
+    "width": 1740,
+    "height": 1304,
+    "slug": "patrol-12-5m-side-jpg",
+    "variants": {
+      "480": "images/opt/Patrol/patrol-12-5m-side-jpg-480.webp",
+      "960": "images/opt/Patrol/patrol-12-5m-side-jpg-960.webp",
+      "1600": "images/opt/Patrol/patrol-12-5m-side-jpg-1600.webp"
+    },
+    "original_bytes": 186669
+  },
+  "Patrol/12-5m-plan.jpg": {
+    "width": 1064,
+    "height": 762,
+    "slug": "patrol-12-5m-plan-jpg",
+    "variants": {
+      "480": "images/opt/Patrol/patrol-12-5m-plan-jpg-480.webp",
+      "960": "images/opt/Patrol/patrol-12-5m-plan-jpg-960.webp",
+      "1064": "images/opt/Patrol/patrol-12-5m-plan-jpg-1064.webp"
+    },
+    "original_bytes": 115890
+  },
+  "Patrol/12-5m-running.jpg": {
+    "width": 5184,
+    "height": 3456,
+    "slug": "patrol-12-5m-running-jpg",
+    "variants": {
+      "480": "images/opt/Patrol/patrol-12-5m-running-jpg-480.webp",
+      "960": "images/opt/Patrol/patrol-12-5m-running-jpg-960.webp",
+      "1600": "images/opt/Patrol/patrol-12-5m-running-jpg-1600.webp"
+    },
+    "original_bytes": 1460195
   }
 }

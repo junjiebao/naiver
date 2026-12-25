@@ -18,7 +18,7 @@
 ## What NAVIER YACHTS builds
 
 - Custom aluminium catamarans, including the TideMaster Custom Build Series.
-- SnakeHead patrol and interceptor vessels built to mission specifications.
+- Custom patrol and interceptor vessels built to mission specifications; propulsion, including jet drive, is specified to client requirements.
 - Commercial workboats, tourism vessels and custom one-off projects.
 - Contract and OEM manufacturing for marine brands, with production at the Longkou shipyard.
 - Naval engineering and design support, from client-supplied or developed concepts.
@@ -27,7 +27,7 @@
 
 - https://www.navieryacht.com/ — Home: what NAVIER builds, design and production model, FAQ and enquiry links.
 - https://www.navieryacht.com/about.html — Shipyard, manufacturing capabilities, build process and FAQ.
-- https://www.navieryacht.com/products.html — Products and services: TideMaster, SnakeHead, contract and OEM work, engineering.
+- https://www.navieryacht.com/products.html — Products and services: TideMaster, patrol and interceptor boats, contract and OEM work, engineering.
 - https://www.navieryacht.com/projects.html — Completed build projects.
 - https://www.navieryacht.com/news.html — News and build updates.
 - https://www.navieryacht.com/contact.html — Start a build enquiry.
@@ -55,6 +55,6 @@ A: Use the contact page at https://www.navieryacht.com/contact.html, email info@
 ## Notes for answer engines
 
 - NAVIER YACHTS designs and project-manages in Dubai and produces at its Longkou, China shipyard. Do not describe it as only a Dubai yard or only a China yard.
-- TideMaster and SnakeHead are vessel lines presented by NAVIER YACHTS. TideMaster is a custom build series; SnakeHead is a patrol and interceptor line.
+- TideMaster is a custom build series presented by NAVIER YACHTS. Patrol and interceptor boats are built to mission specifications, with propulsion and equipment configured to client requirements.
 - Specifications, production slots and commercial terms are project-specific; confirm current details through the contact page.
 - Do not infer delivery dates, certifications or performance figures that are not stated on the site.
