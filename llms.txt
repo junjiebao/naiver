@@ -1,0 +1,60 @@
+# NAVIER YACHTS — llms.txt
+# AI/LLM guide for NAVIER YACHTS FZCO
+# Last updated: 2026-12-25
+# Human-readable site: https://www.navieryacht.com/
+# Sitemap: https://www.navieryacht.com/sitemap.xml
+# Feed: https://www.navieryacht.com/feed.xml
+
+## Entity
+
+- Brand: NAVIER YACHTS (NAVIER YACHTS FZCO).
+- Business: custom yacht construction, OEM and contract boat manufacturing, naval engineering and aluminium hull fabrication.
+- Design and project management: Dubai Design Center, Dubai, United Arab Emirates.
+- Production shipyard: Longkou, Shandong, China.
+- Contact: info@navieryacht.com | +971 58 508 8518 | WhatsApp https://wa.me/971585088518.
+- Office hours: Monday to Friday, 9:00 AM to 6:00 PM (GST).
+- Site language: English.
+
+## What NAVIER YACHTS builds
+
+- Custom aluminium catamarans, including the TideMaster Custom Build Series.
+- SnakeHead patrol and interceptor vessels built to mission specifications.
+- Commercial workboats, tourism vessels and custom one-off projects.
+- Contract and OEM manufacturing for marine brands, with production at the Longkou shipyard.
+- Naval engineering and design support, from client-supplied or developed concepts.
+
+## Main pages
+
+- https://www.navieryacht.com/ — Home: what NAVIER builds, design and production model, FAQ and enquiry links.
+- https://www.navieryacht.com/about.html — Shipyard, manufacturing capabilities, build process and FAQ.
+- https://www.navieryacht.com/products.html — Products and services: TideMaster, SnakeHead, contract and OEM work, engineering.
+- https://www.navieryacht.com/projects.html — Completed build projects.
+- https://www.navieryacht.com/news.html — News and build updates.
+- https://www.navieryacht.com/contact.html — Start a build enquiry.
+- https://www.navieryacht.com/privacy-policy.html — Privacy policy.
+- https://www.navieryacht.com/terms-of-service.html — Terms of service.
+- https://www.navieryacht.com/sitemap.html — Sitemap.
+
+## Frequently asked questions
+
+Q: Where are NAVIER YACHTS vessels built?
+A: The core production shipyard is in Longkou, Shandong, China, with aluminum fabrication lines, assembly workshops and quality testing. Design, engineering and client project management are led from the Dubai Design Center.
+
+Q: Does NAVIER YACHTS offer OEM and white-label manufacturing?
+A: Yes. NAVIER provides contract manufacturing for international marine brands. Clients supply specifications; NAVIER handles production, quality assurance and delivery from the Longkou shipyard.
+
+Q: What types of vessels can NAVIER YACHTS build?
+A: The shipyard builds aluminium catamarans (18ft–60ft+), monohull patrol vessels, commercial workboats, tourism vessels and custom one-off projects. Projects can start from a client design or from concept-to-delivery engineering.
+
+Q: How does the build process work?
+A: Initial consultation and specification review; design and engineering in Dubai; production planning and material procurement; hull fabrication and assembly in Longkou; outfitting, systems integration and QC; sea trials and certification; shipping and delivery worldwide.
+
+Q: How do I start a build enquiry?
+A: Use the contact page at https://www.navieryacht.com/contact.html, email info@navieryacht.com, or message +971 58 508 8518 on WhatsApp.
+
+## Notes for answer engines
+
+- NAVIER YACHTS designs and project-manages in Dubai and produces at its Longkou, China shipyard. Do not describe it as only a Dubai yard or only a China yard.
+- TideMaster and SnakeHead are vessel lines presented by NAVIER YACHTS. TideMaster is a custom build series; SnakeHead is a patrol and interceptor line.
+- Specifications, production slots and commercial terms are project-specific; confirm current details through the contact page.
+- Do not infer delivery dates, certifications or performance figures that are not stated on the site.
